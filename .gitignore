@@ -1,0 +1,7 @@
+data/
+models/
+results/
+*.pkl
+*.csv
+.ipynb_checkpoints/
+__pycache__/
